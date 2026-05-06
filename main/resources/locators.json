@@ -1,0 +1,13 @@
+{
+  "username": { "type": "id", "value": "username" },
+  "password": { "type": "id", "value": "password" },
+  "signInBtn": { "type": "id", "value": "signInBtn" },
+
+  "errorMessage": { "type": "css", "value": ".alert-danger" },
+
+  "userRadio": { "type": "xpath", "value": "//input[@value='user']" },
+  "okayBtn": { "type": "id", "value": "okayBtn" },
+  "termsCheckbox": { "type": "id", "value": "terms" },
+
+  "dropdown": { "type": "css", "value": "select.form-control" }
+}
